@@ -1,0 +1,22 @@
+{
+  "commit": "111adfcd42e27c34f94241b534666fc093dc0ee5",
+  "measurements": [
+    {
+      "elements_per_second": 804150.0375247855,
+      "median_nanoseconds": 12435490.310714286,
+      "name": "in_memory_throughput/listen_notify/10000"
+    },
+    {
+      "elements_per_second": 101462.08916640926,
+      "median_nanoseconds": 98558979.83333334,
+      "name": "in_memory_throughput/pipelined_inserts/10000"
+    },
+    {
+      "elements_per_second": 549663.8455806123,
+      "median_nanoseconds": 18192937.52063492,
+      "name": "in_memory_throughput/select_rows/10000"
+    }
+  ],
+  "pr": 148,
+  "recorded_at": "2026-12-06T17:08:10Z"
+}

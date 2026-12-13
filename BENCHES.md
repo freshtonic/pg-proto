@@ -22,3 +22,6 @@ one result, which is replaced when that pull request's benchmarks run again.
 | [#129](https://github.com/freshtonic/pg-proto/pull/129) | `c3874ab7fea2` | 2026-11-04T00:50:37Z | `in_memory_throughput/listen_notify/10000` | 12.118 | 825,186 |
 | [#129](https://github.com/freshtonic/pg-proto/pull/129) | `c3874ab7fea2` | 2026-11-04T00:50:37Z | `in_memory_throughput/pipelined_inserts/10000` | 73.395 | 136,248 |
 | [#129](https://github.com/freshtonic/pg-proto/pull/129) | `c3874ab7fea2` | 2026-11-04T00:50:37Z | `in_memory_throughput/select_rows/10000` | 14.840 | 673,840 |
+| [#151](https://github.com/freshtonic/pg-proto/pull/151) | `77d3e9fe22e9` | 2026-12-13T17:08:00Z | `in_memory_throughput/listen_notify/10000` | 12.739 | 784,993 |
+| [#151](https://github.com/freshtonic/pg-proto/pull/151) | `77d3e9fe22e9` | 2026-12-13T17:08:00Z | `in_memory_throughput/pipelined_inserts/10000` | 92.711 | 107,863 |
+| [#151](https://github.com/freshtonic/pg-proto/pull/151) | `77d3e9fe22e9` | 2026-12-13T17:08:00Z | `in_memory_throughput/select_rows/10000` | 17.849 | 560,249 |
